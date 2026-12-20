@@ -26,6 +26,7 @@ body{
     background:
         linear-gradient(90deg, rgba(40, 0, 66, .72), rgba(0, 0, 0, .68)),
         url("May 22, 2025, 01_19_17 PM.png") center 35% / cover;
+    background-attachment: scroll, fixed;
     box-shadow: #d8b4fe 0 0 10px;
     display: flex;
     flex-direction: row;
@@ -753,6 +754,7 @@ span:hover{
         background:
             linear-gradient(180deg, rgba(40, 0, 66, .72), rgba(0, 0, 0, .68)),
             url("May 22, 2025, 01_19_17 PM.png") center 35% / cover;
+        background-attachment: scroll, fixed;
         border-left: 1px solid #d8b4fe;
         box-shadow: -4px 0 14px rgba(216, 180, 254, .2);
         transform: translateX(100%);
