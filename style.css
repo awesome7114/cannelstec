@@ -606,15 +606,21 @@ span:hover{
 
 #services{
     width: 100%;
-    margin: 0;
+    margin: 0 auto;
     padding: 2rem 0;
 }
 
 #services > .container{
-    width: 100%;
-    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: min(100%, 1200px);
+    margin: 0 auto;
     padding: 1rem clamp(1rem, 5vw, 4rem);
+}
 
+#services .sub-title{
+    text-align: center;
 }
 
 .services-list{
@@ -624,12 +630,14 @@ span:hover{
     width: min(100%, 1200px);
     margin: 20px auto 0;
     justify-content: center;
+    justify-items: center;
 }
 
 .services-list > div{
     background: #3a3a3a;
     color: #ffffff;
     padding: 32px;
+    text-align: center;
     font-size: 13px;
     font-weight: 300;
     border-radius: 10px;
@@ -709,6 +717,7 @@ span:hover{
         position: fixed;
         z-index: 999;
         top: 62px;
+        bottom: 20px;
         right: 0;
         display: flex;
         flex-direction: column;
