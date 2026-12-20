@@ -620,10 +620,10 @@ span:hover{
 }
 
 #services .sub-title{
-    color: rgb(59, 0, 77);
-    font-size: clamp(3rem, 8vw, 6rem);
-    font-weight: 800;
-    line-height: 1.05;
+    color: rgba(59, 0, 77, 0);
+    font-size: clamp(3rem, 9vw, 6rem);
+    font-weight: 900;
+    line-height: 1.07;
     text-align: center;
 }
 
@@ -717,6 +717,8 @@ span:hover{
     }
 }
 
+/* ---------------------------Screen Sizes -----------------------------*/
+
 @media (max-width: 680px){
     body{
         padding-top: 70px;
@@ -740,7 +742,7 @@ span:hover{
         flex-direction: column;
         flex-wrap: nowrap;
         justify-content: flex-start;
-        gap: .45rem;
+        gap: .95rem;
         width: min(50vw, 220px);
         height: calc(100vh - 62px);
         height: calc(100dvh - 62px);
@@ -800,7 +802,7 @@ span:hover{
     .header a{
         width: 100%;
         padding: .65rem .75rem;
-        font-size: 15px;
+        font-size: 21px;
         letter-spacing: 0;
     }
 
