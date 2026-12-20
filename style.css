@@ -620,7 +620,23 @@ span:hover{
 }
 
 #services .sub-title{
+    color: rgb(59, 0, 77);
+    font-size: clamp(3rem, 8vw, 6rem);
+    font-weight: 800;
+    line-height: 1.05;
     text-align: center;
+}
+
+@supports ((-webkit-background-clip: text) or (background-clip: text)){
+    #services .sub-title{
+        background-image: url("May 22, 2025, 01_19_17 PM.png");
+        background-position: center;
+        background-size: cover;
+        background-clip: text;
+        -webkit-background-clip: text;
+        color: transparent;
+        -webkit-text-fill-color: transparent;
+    }
 }
 
 .services-list{
