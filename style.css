@@ -710,6 +710,7 @@ span:hover{
         flex-wrap: nowrap;
         justify-content: space-between;
         min-height: 62px;
+        font: 1.2em;
         gap: 1rem;
     }
 
@@ -723,7 +724,7 @@ span:hover{
         flex-direction: column;
         flex-wrap: nowrap;
         justify-content: flex-start;
-        gap: .25rem;
+        gap: .45rem;
         width: min(50vw, 220px);
         height: calc(100vh - 62px);
         height: calc(100dvh - 62px);
